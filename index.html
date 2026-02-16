@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
+    <title>FL Near Me</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+    <nav class="navbar">
+    <div class="logo">FL Near Me</div> 
+        
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li class="dropdown">
+                <a href="#">Seller ▾</a>
+                <ul class="dropdown-menu">     
+                    <li><a href="seller_profile.php">Seller Profile</a></li>
+                    <li><a href="Business_owner_reg.php">Seller Register</a></li>
+                    <li><a href="seller_login.php">Seller Login</a></li>
+                    </ul>
+            </li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Navbar End -->
+
+    <!-- Body start -->
+     <div class="hero">
+
+            <div class="hero-text">
+            <h1>Find Verified <br/> 
+                Forever Living <br/>
+                Business Owners <br/>
+                 Near You</h1>
+            <p>
+                Connect instantly with trusted distributors via WhatsApp.
+            </p>
+        <form action="search_page.php" method="GET">
+            <input 
+                name="search" 
+                type="text" 
+                placeholder="Enter city or suburb" 
+                class="hero-textbox"
+                required
+            >
+            <!-- <button class="hero-btn" style="font-size: medium; border: 0cm; width: 444px;" type="submit">Find distributor</button> -->
+             <button class="hero-btn" type="submit">Find distributor</button>
+
+        </form>
+
+            <a href="Business_owner_reg.php" class="hero-btn2">Join as Business Owner</a>
+        </div>
+
+        <div class="hero-slider">
+            <img src="img/prod_1.jpg" class="slide active">
+            <img src="img/prod_2.jpg" class="slide">
+            <img src="img/prod_3.jpg" class="slide">
+        </div>
+     </div>
+
+<footer class="site-footer">
+  <div class="footer-container">
+    <!-- Company info -->
+    <div class="footer-company">
+      <h3>FL Near Me</h3>
+      <p>Connecting you with verified Forever Living business owners near you.</p>
+    </div>
+
+    <!-- Social media -->
+    <div class="footer-social">
+      <h4>Follow Us</h4>
+      <div class="social-links">
+        <a href="https://www.facebook.com" target="_blank">Facebook</a>
+        <a href="https://www.instagram.com" target="_blank">Instagram</a>
+        <a href="https://www.twitter.com" target="_blank">Twitter</a>
+        <a href="https://www.whatsapp.com" target="_blank">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom copyright -->
+  <div class="footer-bottom">
+    <p>© 2026 FL Near Me. All rights reserved.</p>
+  </div>
+</footer>
+
+
+        
+    <!-- Body end -->
+
+    <!-- JavaScript: Place at the end, after all HTML -->
+    <script>
+        const slides = document.querySelectorAll('.slide');
+        let currentSlide = 0;
+
+        setInterval(function() {
+            slides[currentSlide].classList.remove('active');
+            currentSlide = (currentSlide + 1) % slides.length;
+            slides[currentSlide].classList.add('active');
+        }, 4000); // 3 seconds per slide
+
+        // const menuToggle = document.querySelector('.menu-toggle'); 
+        // const navLinks = document.querySelector('.nav-links');
+        // menuToggle.addEventListener('click', () => { navLinks.classList.toggle('show'); 
+            
+        // })
+            function toggleMenu() {
+        document.getElementById("navLinks").classList.toggle("show");
+    }
+        
+    </script>
+
+</body>
+</html>
